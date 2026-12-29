@@ -7,7 +7,7 @@
   <div class="camisa">
     <div class="container-camisa">
       <img class="emVolta" src="assets/Davizord%20site%20splat2.png" alt="">
-      <p-carousel class="slider-mask" [ngClass]="{'mask-active': maskApplied}" [showIndicators]="false"
+      <p-carousel class="slider-mask" [showIndicators]="false"
                   [showNavigators]="false"
                   [value]="products" [numVisible]="1" [numScroll]="1" [circular]="true" autoplayInterval="10000"
                   (onPage)="onCarouselChange()">
@@ -15,7 +15,7 @@
           <div class="border-1 surface-border border-round m-2 p-3">
             <div class="mb-3">
               <div class="relative mx-auto">
-                <img src="assets/imagemcamisa2.png"
+                <img [src]="product.image"
                      [alt]="product.name"
                      class="dentro"/>
               </div>
@@ -37,9 +37,9 @@
       <img ngSrc="assets/yoda.jpg" class="yoda-bg" height="168" width="200" alt="">
     </div>
     <div class="yoda">
-      <img class="logo" ngSrc="assets/Star_Wars_Logo.svg.png" alt="" height="100" width="200">
-      <img class="front-image" ngSrc="assets/126208.jpg" alt="" height="300" width="200">
-      <img ngSrc="assets/yoda.jpg" class="yoda-bg" height="168" width="200">
+      <img class="logo" ngSrc="assets/dvz-title.jpeg" alt="" height="100" width="200">
+      <img class="front-image" ngSrc="../../../../assets/dvzrd.gif" alt="" height="300" width="200">
+      <img ngSrc="assets/dvzrdImage.jpeg" class="yoda-bg" height="168" width="200">
     </div>
     <div class="yoda">
       <img class="logo" ngSrc="assets/Star_Wars_Logo.svg.png" alt="" height="100" width="200">
