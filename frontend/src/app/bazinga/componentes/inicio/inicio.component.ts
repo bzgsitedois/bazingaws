@@ -1,5 +1,6 @@
 import {AfterViewInit, Component, CUSTOM_ELEMENTS_SCHEMA} from '@angular/core';
 import {CarouselModule} from "primeng/carousel";
+import {NgOptimizedImage} from "@angular/common";
 
 @Component({
   selector: 'app-inicio',
@@ -7,7 +8,8 @@ import {CarouselModule} from "primeng/carousel";
   styleUrl: './inicio.component.scss',
   standalone: true,
   imports: [
-    CarouselModule
+    CarouselModule,
+    NgOptimizedImage
   ],
   schemas: [CUSTOM_ELEMENTS_SCHEMA]
 })
